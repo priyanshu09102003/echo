@@ -26,7 +26,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <ClerkProvider>
+    <ClerkProvider
+      appearance={{
+      options: {
+        logoImageUrl: "/logo.svg",
+      },
+    }}
+    >
       <html lang="en">
         <body
           className={`${inter.variable} ${geistMono.variable} antialiased`}
