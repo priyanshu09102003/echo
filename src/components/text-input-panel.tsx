@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Textarea } from "@/components/ui/textarea";
 
 
-import { TEXT_MAX_LENGTH } from "@/features/text-to-speech/data/constants";
+import { TEXT_MAX_LENGTH, COST_PER_UNIT } from "@/features/text-to-speech/data/constants";
 
 export function TextInputPanel(){
     const [text, setText] = useState("")
@@ -35,6 +35,44 @@ export function TextInputPanel(){
                         maxLength={TEXT_MAX_LENGTH}
                     />
 
+                    {/* Bottom info */}
+                    <div className="flex items-center justify-between">
+                        <Badge variant="outline" className="gap-1.5 border-dashed">
+                            <Coins className="size-3 text-chart-5" />
+                            <span className="text-xs">
+                                {text.length === 0 ? (
+                                "Start typing to estimate"
+                                ) : (
+                                <>
+                                    <span className="tabular-nums">
+                                    ${(text.length * COST_PER_UNIT).toFixed(4)}
+                                    </span>{" "}
+                                    estimated
+                                </>
+                                )}
+                            </span>
+                        </Badge>
+
+                        <span className="text-xs text-muted-foreground">
+                            {text.length.toLocaleString()} / {TEXT_MAX_LENGTH.toLocaleString()} characters
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                {/* Action bar */}
+
+                <div className="flex items-center justify-end p-3">
+                    <Button
+                        size="sm"
+                        disabled={!text.trim()}
+                        onClick={handleGenerate}
+                        className="w-full lg:w-auto"
+                    >
+                        Generate speech
+                    </Button>
                 </div>
             </div>
         </div>

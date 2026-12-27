@@ -6,9 +6,9 @@ export function HeroPattern(){
             <WavyBackground
                 colors={["#60A5FA", "#38BDF8", "#22D3EE", "#818CF8", "#93C5FD"]}
                 backgroundFill="hsl(0 0% 100%)"
-                blur={18}
+                blur={10}
                 speed="fast"
-                waveOpacity={0.25}
+                waveOpacity={0.2}
                 waveWidth={130}
                 waveYOffset={270}
                 containerClassName="h-full"
