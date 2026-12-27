@@ -133,7 +133,7 @@ export function DashboardSidebar() {
         <Sidebar collapsible="icon" className="shadow-[6px_0_24px_-2px_rgba(0,0,0,0.18)]">
             <SidebarHeader className="flex flex-col gap-4 pt-4">
                 <div 
-                className="flex items-center gap-2 pl-1 group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:pl-0">
+                className="flex items-center gap-2 pl-1 group-data-[collapsible=icon]:flex-col group-data-[collapsible=icon]:justify-center group-data-[collapsible=icon]:pl-0">
                 <Image
                     src="/logo.svg"
                     alt="Echo"
@@ -157,7 +157,7 @@ export function DashboardSidebar() {
                         />
                     ))}
                 </div>
-                <SidebarTrigger className="ml-auto lg:hidden" />
+                <SidebarTrigger className="ml-auto group-data-[collapsible=icon]:hidden" />
                 </div>
                 <SidebarMenu>
                 <SidebarMenuItem>
@@ -188,7 +188,7 @@ export function DashboardSidebar() {
                 </SidebarMenu>
             </SidebarHeader>
             <div className="border-b border-dashed border-border" />
-            <SidebarContent>
+            <SidebarContent className="max-lg:gap-0 max-lg:overflow-hidden">
             <NavSection items={mainMenuItems} pathname={pathname} />
             <NavSection
             label="Others"
@@ -221,6 +221,7 @@ export function DashboardSidebar() {
                 </SidebarMenuItem>
             </SidebarMenu>
             </SidebarFooter>
+            <SidebarTrigger className="absolute top-5 -right-3.5 z-30 hidden rounded-full border border-border bg-white shadow-md md:group-data-[collapsible=icon]:flex" />
             <SidebarRail />
         </Sidebar>
     )
