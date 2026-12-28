@@ -4,7 +4,7 @@ export function HeroPattern(){
     return(
         <div className="pointer-events-none absolute inset-0 hidden overflow-hidden [mask-image:linear-gradient(to_bottom,black_40%,transparent_70%)] md:block">
             <WavyBackground
-                colors={["#60A5FA", "#38BDF8", "#22D3EE", "#818CF8", "#93C5FD"]}
+                colors={["#A5F3FC", "#5EEAD4", "#7DD3FC", "#818CF8", "#A78BFA"]}
                 backgroundFill="hsl(0 0% 100%)"
                 blur={10}
                 speed="fast"
