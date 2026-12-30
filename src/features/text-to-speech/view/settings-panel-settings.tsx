@@ -15,6 +15,7 @@ import {
   PopoverContent,
   PopoverTrigger,
 } from "@/components/ui/popover";
+import { VoiceSelector } from "./voice-selector";
 
 
 export function SettingsPanelSettings() {
@@ -36,9 +37,7 @@ export function SettingsPanelSettings() {
     <>
       {/* Voice Style Dropdown Section */}
       <div className="border-b border-dashed p-4">
-        <p className="text-sm text-muted-foreground">
-            Voice selector will be here
-        </p>
+        <VoiceSelector/>
       </div>
 
       {/* Voice Adjustments Section */}
