@@ -51,3 +51,5 @@ next-env.d.ts
 
 #System voices
 /scripts/system-voices
+
+__pycache__
